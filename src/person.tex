@@ -1,0 +1,26 @@
+% personal informations
+\def \firstname {John}
+\def \lastname {Doe}
+\def \jobtitle {job title}
+\def \web {johndoe.com}
+\def \mail {me@johndoe.com}
+\def \phone {+1 781 555 1212}
+\def \git {johndoe}
+
+% vcard
+\def \vcard{"
+    BEGIN:VCARD
+    VERSION:3.0
+    N:John;Doe;;Mr.
+    FN:Mr. John Doe
+    TITLE:CEO Doe Enterprises
+    ORG:Doe Enterprises
+    PHOTO;VALUE=URI;TYPE=JPEG:https://johndoe.com/path/to/jpeg/images.jpeg
+    TEL;TYPE=MOBILE:+1 781 555 1212
+    EMAIL:me@johndoe.com
+    URL:https://johndoe.com
+    REV:2017-29-01T13:52:43Z
+    BDAY:19880310
+    ADR;TYPE=WORK,PREF:;;2 Some Avenue;Anytown;SF;11111;USA
+    END:VCARD
+"}

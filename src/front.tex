@@ -12,6 +12,9 @@
 \usepackage{fontawesome}     % icon font
 \usepackage{xcolor}          % more colour options
 
+% load personal informations
+\input{src/person.tex}
+
 % load and configure tikz libraries
 \usetikzlibrary{matrix,calc,positioning}
 
@@ -25,11 +28,8 @@
 \newlength{\seplineheight}   \setlength{\seplineheight}{1pt}
 \newlength{\seplinedistance} \setlength{\seplinedistance}{0.3cm}
 
-% colour options
-\definecolor{seplinecolour}{HTML}{357f2d}  % green
-\definecolor{iconcolour}{HTML}{2f3142}     % dark
-\definecolor{textcolour}{HTML}{2f3142}     % dark
-\definecolor{jobtitlecolour}{HTML}{474a65} % light dark
+% load theme
+\input{src/theme/default}
 
 % change global colour
 \makeatletter
@@ -46,9 +46,9 @@
     \begin{tikzpicture}
       % name
       \matrix[every node/.style={anchor=center,font=\huge},anchor=center] (name) {
-        \node{John}; \\
-        \node{Doe}; \\
-        \node{\color{jobtitlecolour}\normalsize\textit{job title}}; \\
+        \node{\firstname}; \\
+        \node{\lastname}; \\
+        \node{\color{jobtitlecolour}\normalsize\textit{\jobtitle}}; \\
       };
       % sep line 1
       \node[below=\seplinedistance of name] (hl1) {};
@@ -57,10 +57,10 @@
       \matrix [below=\seplinedistance of hl1,%
                column 1/.style={anchor=center,color=iconcolour},%
                column 2/.style={anchor=west}] (contact){
-        \node{\faGlobe}; & \node{johndoe.com};\\
-        \node{\faEnvelope}; &\node{me@johndoe.com};\\
-        \node{\faPhone}; &\node{+1 781 555 1212}; \\
-        \node{\faGithub}; &\node{johndoe}; \\
+        \node{\faGlobe}; & \node{\web};\\
+        \node{\faEnvelope}; &\node{\mail};\\
+        \node{\faPhone}; &\node{\phone}; \\
+        \node{\faGithub}; &\node{\git}; \\
       };
       % sep line 2
       \node[below=\seplinedistance of contact] (hl2) {};

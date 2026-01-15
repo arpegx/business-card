@@ -1,4 +1,5 @@
 build.sh
 *.log
+*.aux
 back.pdf
 front.pdf
